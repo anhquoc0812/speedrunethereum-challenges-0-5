@@ -1,0 +1,56 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+.vercel/
+ipfs-upload.config.json
+
+# Dependencies
+node_modules/
+
+# Yarn
+.yarn/*
+!.yarn/releases
+.yarn/install-state.gz
+
+# Next.js / build outputs
+.next/
+out/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+.eslintcache
+
+# Hardhat build & local artifacts
+artifacts/
+cache/
+artifacts-zk/
+cache-zk/
+coverage/
+coverage.json
+temp/
+packages/hardhat/types/
+packages/hardhat/generated/
+deployments/default/
+deployments/localhost/
+
+# IDE, AI assistant configs & misc
+.agents/
+.ai/
+.claude/
+.cursor/
+.opencode/
+.vscode/
+.idea/
+.husky/
+.mcp.json
+opencode.json
+AGENTS.md
+CLAUDE.md
+.DS_Store
+*.log
+
+# Submission archives
+*.pdf
+*.zip
